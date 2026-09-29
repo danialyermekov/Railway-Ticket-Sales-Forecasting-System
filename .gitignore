@@ -1,0 +1,37 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data
+data/
+artifacts/*.csv
+notebooks/processed_datasets/
+notebooks/models_metadata/
+notebooks/*.csv
+notebooks/error_analysis.png
+results/*.csv
+results/*.npy
+archive.ipynb
+
+# CatBoost
+catboost_info/
+models/artifacts/
+*.cbm
+*.joblib
+lgbm*.txt
+
+# Local drafts
+marp.md
+notebooks/model_training.ipynb
+notebooks/predictions*.ipynb
+
+# IDE settings
+.vscode/
+.idea/
